@@ -1,0 +1,216 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Social Media</title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<div class="navbar">
+
+    <div class="logo">
+        Mini Social Media
+    </div>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search users or posts">
+    </div>
+
+    <div class="nav-icons">
+        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-user-group"></i>
+        <i class="fa-solid fa-bell"></i>
+    </div>
+
+</div>
+
+<!-- Main Container -->
+
+<div class="container">
+
+    <!-- Left Sidebar -->
+
+    <div class="left-sidebar">
+
+        <div class="profile-box">
+            <img src="https://i.pravatar.cc/100">
+
+            <h2>vasavi</h2>
+
+            <p>@vasavi</p>
+
+            <div class="followers">
+
+                <div>
+                    <h3>12</h3>
+                    <p>Posts</p>
+                </div>
+
+                <div>
+                    <h3>34</h3>
+                    <p>Following</p>
+                </div>
+
+                <div>
+                    <h3>42</h3>
+                    <p>Followers</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="menu">
+
+            <p><i class="fa-solid fa-house"></i> Home</p>
+
+            <p><i class="fa-solid fa-user"></i> Profile</p>
+
+            <p><i class="fa-solid fa-users"></i> Following</p>
+
+            <p><i class="fa-solid fa-message"></i> Messages</p>
+
+            <p><i class="fa-solid fa-bell"></i> Notifications</p>
+
+        </div>
+
+    </div>
+
+    <!-- Middle Feed -->
+
+    <div class="feed">
+
+        <div class="create-post">
+
+            <input type="text"
+            placeholder="What's on your mind?">
+
+            <button>Post</button>
+
+        </div>
+
+        <!-- Post -->
+
+        <div class="post">
+
+            <div class="post-header">
+
+                <img src="https://i.pravatar.cc/50">
+
+                <div>
+                    <h3>vasavi</h3>
+                    <p>2 hours ago</p>
+                </div>
+
+            </div>
+
+            <p>
+                Today I started my internship project!
+                Building a mini social media app using Django.
+            </p>
+
+            <div class="post-actions">
+
+                <button>👍 Like</button>
+
+                <button>💬 Comment</button>
+
+            </div>
+
+        </div>
+
+        <!-- Post -->
+
+        <div class="post">
+
+            <div class="post-header">
+
+                <img src="https://i.pravatar.cc/51">
+
+                <div>
+                    <h3>rahul</h3>
+                    <p>3 hours ago</p>
+                </div>
+
+            </div>
+
+            <p>
+                Django is amazing! Learning backend development.
+            </p>
+
+            <div class="post-actions">
+
+                <button>👍 Like</button>
+
+                <button>💬 Comment</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Right Sidebar -->
+
+    <div class="right-sidebar">
+
+        <div class="suggestions">
+
+            <h3>Suggestions for you</h3>
+
+            <div class="user">
+
+                <span>sai</span>
+
+                <button>Follow</button>
+
+            </div>
+
+            <div class="user">
+
+                <span>anusha</span>
+
+                <button>Follow</button>
+
+            </div>
+
+            <div class="user">
+
+                <span>kiran</span>
+
+                <button>Follow</button>
+
+            </div>
+
+        </div>
+
+        <div class="trending">
+
+            <h3>Trending</h3>
+
+            <p>#Django</p>
+
+            <p>#Python</p>
+
+            <p>#Internship</p>
+
+            <p>#Coding</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
